@@ -1,0 +1,8 @@
+Scheduled task alwaysdata (Advanced > Scheduled tasks):
+
+Perintah  : php /home/<akun>/teamtrack/artisan schedule:run
+Frekuensi : setiap 1 menit
+Environment: user SSH Anda
+
+Pastikan timezone di config/app.php adalah Asia/Jakarta agar pengingat
+tenggat (tenggat:ingatkan) berjalan pada jam yang benar.
